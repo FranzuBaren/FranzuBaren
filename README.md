@@ -3,9 +3,11 @@
 
 PhD in Theoretical Physics, former Computational Neuroscience postdoc, and Group Audit / Data Science Manager building third-line AI Assurance capabilities in regulated pharma. I work on finite-sample statistical assurance, selection-independence bounds, and empirical reliability harnesses for third-party AI auditing ("benchmarks ≠ assurance").
 
-#### Empirical AI Assurance & Auditor Harnesses
+#### Empirical AI Assurance, Multi-Agent Oversight & Auditor Harnesses
+- **[`swarm-lineage-pilot`](https://github.com/FranzuBaren/swarm-lineage-pilot)** — Pre-registered multi-agent neuro-symbolic oversight & counterfactual fork-and-test benchmark (`1,453` live calls across `Gemini 3.8 Flash`, `Claude Haiku 5.5`, `GPT-5.6-Luna`, green CI): sub-ms SHA-256 provenance mediation + diff-scoped escalation achieves `60/60` (`100%`) corrupt catch-rate at `0/20` benign FPR (`7.5–9.8×` fewer tokens & `25×` lower cost than full-trajectory LLM monitors), holds `20/20` under adaptive evasion and `30/30` (`0/10` FPR) across `22+` turn context compaction.
 - **[`audit-scope-gate`](https://github.com/FranzuBaren/audit-scope-gate)** — Paired-worlds Figure 1 bounded-pilot benchmark (628 live episodes across 5 model families & all three §4.1 pilots of Yang et al., `arXiv:2612.23541`), 2×2 causal factorial, and an executable enclave `SL-0` refusal gate + `sldb-v1` Selection-Locus Disclosure Block ([4-page PDF note](https://github.com/FranzuBaren/audit-scope-gate/blob/main/note_audit_scope_gate.pdf)).
 - **[`auditbench-certify`](https://github.com/FranzuBaren/auditbench-certify)** — Finite-sample certification engine (`Clopper–Pearson + Rogan–Gladen + Youden's J refusal gate`) propagating human-gold calibration uncertainty on AuditBench's 70B hidden organisms.
+- **[`multimodal_sentinel_medvqa`](https://github.com/FranzuBaren/multimodal_sentinel_medvqa)** — Three-agent adversarial VLM grounding-audit pilot exposing same-family semantic-plausibility verification failures (`60%`, 95% CI `[30%, 90%]`, `N=10` on targeted ECG swaps vs `100%` on fake-image controls).
 - **[`auditgym`](https://github.com/FranzuBaren/auditgym)** — Paired-worlds compliance-auditing benchmark framework decomposing AI auditor capitulation under closing-meeting pushback into criterion shift ($\Delta c$) vs. sensitivity loss ($\Delta d'$).
 
 #### White-Box Verification & Mechanistic Interpretability
